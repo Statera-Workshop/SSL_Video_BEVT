@@ -1,0 +1,17 @@
+{
+ "name": "ssl_bevt",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.5881,
+ "chance": 0.6285,
+ "first10_loss": 9.89138,
+ "last10_loss": 5.82292,
+ "gpu_h": 0.11,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 15:48",
+ "notes": "BEVT (Wang et al. 2022): shared transformer, image stream (masked image modelling on the first frame, blockwise 40 %) + video stream (tube masking 50 % with mask tokens); both predict visual tokens. Workshop: tokens = k-means codebook (256) of 16 x 16 patches (paper: DALL-E VQ-VAE tokenizer); pre-training 4000 steps x 32 clips; probe 1333 train / 640 test clips; seed 777"
+}
